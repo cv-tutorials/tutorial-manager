@@ -1,0 +1,13 @@
+{
+  "name": "Proyecto Origen",
+  "shortName": "Origen",
+  "primary": "#282C45",
+  "accent": "#DB0036",
+  "email": "essupport@coachesvoice.com",
+  "emailEs": "essupport@coachesvoice.com",
+  "logo": "logo.png",
+  "languages": [
+    "es"
+  ],
+  "lockup": true
+}

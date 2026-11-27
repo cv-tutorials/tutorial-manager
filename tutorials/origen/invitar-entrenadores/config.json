@@ -1,0 +1,183 @@
+{
+  "version": 2,
+  "partner": "origen",
+  "flow": "invitar-entrenadores",
+  "title": {
+    "es": "Invitar y gestionar entrenadores"
+  },
+  "steps": [
+    {
+      "img": "screenshots/01-inicio.png",
+      "ar": 1.478,
+      "section": "Invitar",
+      "cx": 87.9,
+      "cy": 4.3,
+      "w": 5.4,
+      "h": 7.0,
+      "z": 1.0,
+      "static": false,
+      "es": {
+        "t": "Abre el menú de tu cuenta",
+        "d": "Haz clic en tus iniciales, en la esquina superior derecha de la pantalla."
+      }
+    },
+    {
+      "img": "screenshots/02-menu-cuenta.png",
+      "ar": 1.478,
+      "section": "Invitar",
+      "cx": 75.6,
+      "cy": 24.5,
+      "w": 28,
+      "h": 4.4,
+      "z": 1.4,
+      "static": false,
+      "es": {
+        "t": "Ve a \"Config. del Club\"",
+        "d": "Selecciona \"Config. del Club\" en el menú desplegable."
+      }
+    },
+    {
+      "img": "screenshots/03-config-organizacion.png",
+      "ar": 1.478,
+      "section": "Invitar",
+      "cx": 11.3,
+      "cy": 32.8,
+      "w": 17,
+      "h": 4.8,
+      "z": 1.6,
+      "static": false,
+      "es": {
+        "t": "Abre \"Mis Entrenadores\"",
+        "d": "En la barra lateral izquierda, bajo \"Mi Club\", haz clic en \"Mis Entrenadores\": aquí invitas y gestionas a tus entrenadores."
+      }
+    },
+    {
+      "img": "screenshots/04-mis-entrenadores.png",
+      "ar": 1.478,
+      "section": "Invitar",
+      "cx": 84.0,
+      "cy": 24.2,
+      "w": 6,
+      "h": 5,
+      "z": 1.7,
+      "static": false,
+      "es": {
+        "t": "Inicia una invitación",
+        "d": "Haz clic en el botón \"Invitar\", arriba a la derecha del panel de entrenadores."
+      }
+    },
+    {
+      "img": "screenshots/05-invitar-email.png",
+      "ar": 1.478,
+      "section": "Invitar",
+      "cx": 82.9,
+      "cy": 31.0,
+      "w": 7,
+      "h": 12.5,
+      "z": 1.7,
+      "static": false,
+      "es": {
+        "t": "Elige \"Email\"",
+        "d": "Selecciona \"Email\" para invitar entrenadores por correo. (Usa \"CSV\" para subir una lista grande de una sola vez.)"
+      }
+    },
+    {
+      "img": "screenshots/06-modal-vacio.png",
+      "ar": 1.478,
+      "section": "Invitar",
+      "cx": 36.8,
+      "cy": 33.2,
+      "w": 8,
+      "h": 3.6,
+      "z": 1.7,
+      "static": false,
+      "es": {
+        "t": "Revisa tus invitaciones disponibles",
+        "d": "Junto al título verás cuántas invitaciones te quedan disponibles para tu liga o club."
+      }
+    },
+    {
+      "img": "screenshots/07-escribir-correo.png",
+      "ar": 1.478,
+      "section": "Invitar",
+      "cx": 50.1,
+      "cy": 51.5,
+      "w": 43.5,
+      "h": 12.2,
+      "z": 1.5,
+      "static": false,
+      "es": {
+        "t": "Escribe los correos",
+        "d": "Escribe uno o más correos de entrenadores, separados por comas o saltos de línea. Puedes invitar a varios a la vez."
+      }
+    },
+    {
+      "img": "screenshots/08-correo-listo.png",
+      "ar": 1.478,
+      "section": "Invitar",
+      "cx": 50.3,
+      "cy": 64.0,
+      "w": 45,
+      "h": 12.5,
+      "z": 1.5,
+      "static": false,
+      "es": {
+        "t": "Elige el rol y envía",
+        "d": "Elige el rol (\"Coach\" para entrenadores, \"Admin\" para quien gestiona la liga o club) y haz clic en \"Invitar\"."
+      }
+    },
+    {
+      "img": "screenshots/09-invitacion-enviada.png",
+      "ar": 1.478,
+      "section": "Gestionar",
+      "cx": 50,
+      "cy": 55,
+      "w": 90,
+      "h": 45,
+      "z": 1,
+      "static": true,
+      "noSpot": true,
+      "es": {
+        "t": "Tu entrenador ya está invitado",
+        "d": "De vuelta en la lista, el entrenador aparece como \"Pending\" hasta que acepta la invitación desde su correo; cuando entra, pasa a \"Active\"."
+      }
+    },
+    {
+      "img": "screenshots/09-invitacion-enviada.png",
+      "ar": 1.478,
+      "section": "Gestionar",
+      "cx": 94.8,
+      "cy": 56.3,
+      "w": 3.5,
+      "h": 5,
+      "z": 1.8,
+      "static": false,
+      "es": {
+        "t": "Abre el menú del entrenador",
+        "d": "Junto al entrenador, haz clic en el botón \"…\" para ver sus opciones."
+      }
+    },
+    {
+      "img": "screenshots/10-menu-reenviar-eliminar.png",
+      "ar": 1.478,
+      "section": "Gestionar",
+      "cx": 89.7,
+      "cy": 63.5,
+      "w": 14.5,
+      "h": 9.5,
+      "z": 1.0,
+      "static": false,
+      "es": {
+        "t": "Reenvía o elimina la invitación",
+        "d": "Elige \"Reenviar Invitación\" si el entrenador no recibió el correo (pídele también que revise su carpeta de spam), o \"Eliminar Invitación\" si la enviaste por error. Al eliminarla, esa invitación vuelve a quedar disponible."
+      }
+    }
+  ],
+  "ui": {
+    "es": {
+      "doneT": "¡Ya puedes invitar a tus entrenadores!",
+      "doneD": "Ahora puedes invitar entrenadores por correo, definir su rol y reenviar o eliminar invitaciones. Repite estos pasos cada vez que sumes entrenadores nuevos a Proyecto Origen.",
+      "lead": "Para administradores de ligas y clubes de Proyecto Origen. Invita entrenadores por correo y gestiona sus invitaciones."
+    }
+  }
+}

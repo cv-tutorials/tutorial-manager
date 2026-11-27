@@ -101,6 +101,14 @@
  .btn.lg{padding:13px 26px; font-size:14px}
  .btn:focus-visible{outline:3px solid rgba(0,20,137,.4); outline-offset:2px}
 
+ /* Partner lockup (CV Brand Guidelines 2026 p28): CV secondary + partner logo at equal footprint,
+    thin rounded divider, COAC-width buffer (~34px at 32px CV height), never below 30px tall. */
+ .lockup{display:flex; align-items:center; flex:none}
+ .lockup .lk-cv{height:32px; width:auto}
+ .lockup .lk-p{height:51px; width:auto}
+ .lockup .lk-div{width:2px; height:46px; border-radius:2px; background:var(--slate); opacity:.35; margin:0 34px}
+ body.lockup .power{display:none}  /* footer "powered by" CV logo is 16px: below the 30px brand minimum */
+ @media (max-width:620px){ .lockup .lk-div{margin:0 20px} }
  .foot{margin:16px 24px 18px; padding-top:14px; border-top:1px solid var(--line);
    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px}
  .power{display:inline-flex; align-items:center; gap:9px; font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:.6px; font-weight:700}
