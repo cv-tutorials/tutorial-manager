@@ -245,7 +245,7 @@
    if(LANGS.length>1){document.getElementById("lEn").classList.toggle("on",lang==="en");
    document.getElementById("lEs").classList.toggle("on",lang==="es");}
    document.getElementById("uPow").textContent=u.power;
-   const M=u.email||EMAIL; document.getElementById("uHelp").innerHTML=u.help+' <a href="mailto:'+M+'">'+M+'</a>';
+   const M=u.email||EMAIL; document.getElementById("uHelp").innerHTML=u.noEmail?u.help:u.help+' <a href="mailto:'+M+'">'+M+'</a>';
    // intro
    document.getElementById("iEye").textContent=u.eyebrow;
    document.getElementById("iH").textContent=u.title;

@@ -152,7 +152,9 @@ function buildTutorial(engineTemplate, partner, config, configDir, baseDir) {
   if (partner.lockup && partner._logoDataUri) {
     const cvSec = 'data:image/svg+xml;base64,' + fs.readFileSync(path.join(__dirname, '..', 'engine', 'brand', 'cv-secondary-slate.svg')).toString('base64');
     html = html.replace('<img src="__LOGO__" alt="__PARTNER_NAME__">',
-      `<div class="lockup"><img class="lk-cv" src="${cvSec}" alt="Coaches' Voice"><span class="lk-div" aria-hidden="true"></span><img class="lk-p" src="__LOGO__" alt="__PARTNER_NAME__"></div>`);
+      (config.lockupPartnerFirst || partner.lockupPartnerFirst)
+        ? `<div class="lockup"><img class="lk-p" src="__LOGO__" alt="__PARTNER_NAME__"><span class="lk-div" aria-hidden="true"></span><img class="lk-cv" src="${cvSec}" alt="Coaches' Voice"></div>`
+        : `<div class="lockup"><img class="lk-cv" src="${cvSec}" alt="Coaches' Voice"><span class="lk-div" aria-hidden="true"></span><img class="lk-p" src="__LOGO__" alt="__PARTNER_NAME__"></div>`);
     html = html.replace('<body>', '<body class="lockup">');
   }
 
